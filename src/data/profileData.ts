@@ -114,8 +114,16 @@ skills: [
       description: "Full Featured EDI translation and integration platform",
       tech: ["React", "Node.js", "MongoDB", "Auth0", "Tailwind"],
       demoUrl: "https://schema-scout.vercel.app/",
-        githubUrl: "https://github.com/dtallon1984",
-      image: "🛄"
+      githubUrl: "https://github.com/dtallon1984",
+      image: "/schemascout-icon.svg"
+    },
+    {
+      name: "EmojiThat",
+      description: "Multiplayer emoji puzzle game — decode and encode emoji sequences to win",
+      tech: ["React", "TypeScript", "Supabase", "Tailwind", "Vite"],
+      demoUrl: "https://emojithat.com",
+      githubUrl: "https://github.com/dtallon1984",
+      image: "/emojithat_logo.png"
     },
     {
       name: "WorkWithMe Task Manager",

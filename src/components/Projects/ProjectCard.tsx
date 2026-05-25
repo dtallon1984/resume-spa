@@ -8,7 +8,13 @@ type ProjectCardProps = {
 
 const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => (
   <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-100">
-    <div className="text-6xl mb-4">{project.image}</div>
+    <div className="mb-4">
+      {project.image.startsWith('/') ? (
+        <img src={project.image} alt={project.name} className="w-16 h-16 object-contain" />
+      ) : (
+        <span className="text-6xl">{project.image}</span>
+      )}
+    </div>
     <h3 className="text-xl font-bold text-gray-800 mb-2">{project.name}</h3>
     <p className="text-gray-600 mb-4">{project.description}</p>
     <div className="flex flex-wrap gap-2 mb-4">
